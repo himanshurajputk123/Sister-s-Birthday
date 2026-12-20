@@ -1,0 +1,329 @@
+/* add-points-btns-home */
+
+position: absolute;
+width: 155px;
+height: 45px;
+left: 82px;
+top: 271px;
+
+
+
+/* plus-three-point */
+
+position: absolute;
+width: 45px;
+height: 45px;
+left: 192px;
+top: 271px;
+
+
+
+/* Rectangle 6 */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 45px;
+height: 45px;
+left: 192px;
+top: 271px;
+
+border: 2px solid #9AABD8;
+border-radius: 5px;
+
+
+/* +3 */
+
+position: absolute;
+width: 30px;
+height: 25.77px;
+left: 199px;
+top: 280px;
+
+font-family: 'Cursed Timer ULiL';
+font-style: normal;
+font-weight: 400;
+font-size: 18px;
+line-height: 28px;
+/* or 155% */
+text-align: center;
+
+color: #9AABD8;
+
+
+
+/* plus-two-point */
+
+position: absolute;
+width: 45px;
+height: 45px;
+left: 136px;
+top: 271px;
+
+
+
+/* +2 */
+
+position: absolute;
+width: 30px;
+height: 25.77px;
+left: 143px;
+top: 280px;
+
+font-family: 'Cursed Timer ULiL';
+font-style: normal;
+font-weight: 400;
+font-size: 18px;
+line-height: 28px;
+/* or 155% */
+text-align: center;
+
+color: #9AABD8;
+
+
+
+/* Rectangle 5 */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 45px;
+height: 45px;
+left: 136px;
+top: 271px;
+
+border: 2px solid #9AABD8;
+border-radius: 5px;
+
+
+/* plus-one-point */
+
+position: absolute;
+width: 45px;
+height: 45px;
+left: 82px;
+top: 271px;
+
+
+
+/* +1 */
+
+position: absolute;
+width: 30px;
+height: 25.77px;
+left: 89px;
+top: 280px;
+
+font-family: 'Cursed Timer ULiL';
+font-style: normal;
+font-weight: 400;
+font-size: 18px;
+line-height: 28px;
+/* or 155% */
+text-align: center;
+
+color: #9AABD8;
+
+
+
+/* Rectangle 4 */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 45px;
+height: 45px;
+left: 82px;
+top: 271px;
+
+border: 2px solid #9AABD8;
+border-radius: 5px;
+
+
+/* add-points-btns-home */
+
+position: absolute;
+width: 155px;
+height: 45px;
+left: 337px;
+top: 271px;
+
+
+
+/* plus-three-point */
+
+position: absolute;
+width: 45px;
+height: 45px;
+left: 447px;
+top: 271px;
+
+
+
+/* Rectangle 6 */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 45px;
+height: 45px;
+left: 447px;
+top: 271px;
+
+border: 2px solid #9AABD8;
+border-radius: 5px;
+
+
+/* +3 */
+
+position: absolute;
+width: 30px;
+height: 25.77px;
+left: 454px;
+top: 280px;
+
+font-family: 'Cursed Timer ULiL';
+font-style: normal;
+font-weight: 400;
+font-size: 18px;
+line-height: 28px;
+/* or 155% */
+text-align: center;
+
+color: #9AABD8;
+
+
+
+/* plus-two-point */
+
+position: absolute;
+width: 45px;
+height: 45px;
+left: 391px;
+top: 271px;
+
+
+
+/* +2 */
+
+position: absolute;
+width: 30px;
+height: 25.77px;
+left: 398px;
+top: 280px;
+
+font-family: 'Cursed Timer ULiL';
+font-style: normal;
+font-weight: 400;
+font-size: 18px;
+line-height: 28px;
+/* or 155% */
+text-align: center;
+
+color: #9AABD8;
+
+
+
+/* Rectangle 5 */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 45px;
+height: 45px;
+left: 391px;
+top: 271px;
+
+border: 2px solid #9AABD8;
+border-radius: 5px;
+
+
+/* plus-one-point */
+
+position: absolute;
+width: 45px;
+height: 45px;
+left: 337px;
+top: 271px;
+
+
+
+/* +1 */
+
+position: absolute;
+width: 30px;
+height: 25.77px;
+left: 344px;
+top: 280px;
+
+font-family: 'Cursed Timer ULiL';
+font-style: normal;
+font-weight: 400;
+font-size: 18px;
+line-height: 28px;
+/* or 155% */
+text-align: center;
+
+color: #9AABD8;
+
+
+
+/* Rectangle 4 */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 45px;
+height: 45px;
+left: 337px;
+top: 271px;
+
+border: 2px solid #9AABD8;
+border-radius: 5px;
+
+
+
+/* board-title-home */
+
+
+
+
+
+/* home-points-text */
+
+position: absolute;
+width: 117px;
+height: 120px;
+left: 100px;
+top: 125px;
+
+font-family: 'Cursed Timer ULiL';
+font-style: normal;
+font-weight: 400;
+font-size: 90px;
+line-height: 127px;
+/* or 141% */
+text-align: center;
+
+color: #F94F6D;
+
+
+
+/* home-points-text */
+
+position: absolute;
+width: 117px;
+height: 120px;
+left: 355px;
+top: 125px;
+
+font-family: 'Cursed Timer ULiL';
+font-style: normal;
+font-weight: 400;
+font-size: 90px;
+line-height: 127px;
+/* or 141% */
+text-align: center;
+
+color: #F94F6D;
+

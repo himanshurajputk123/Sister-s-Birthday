@@ -1,0 +1,27 @@
+@font-face {
+    font-family: fireboys;
+    src: url(FIREBOYS\ Demo.ttf);
+}
+
+.body{
+    width: 50%;
+    border: 3px solid blueviolet;
+    border-radius: 13px;
+    display: flex;
+    background: pink;
+    justify-content: space-around;
+    font-family: fireboys;
+    padding: 20px;
+    margin: 0 auto;
+}
+.img {
+    width: 100%;
+    display: block;
+}
+
+.img-container{
+    margin: 20px;
+    width: 200px;
+    border-radius: 13px;
+    overflow: hidden;
+}
